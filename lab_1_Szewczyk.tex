@@ -1,0 +1,46 @@
+\documentclass{article}
+
+\usepackage[utf8]{inputenc} 
+\usepackage[T1]{fontenc}    
+\usepackage[polish]{babel} 
+
+\usepackage{graphicx}
+
+\title{PUCH: Laboratorium 1}
+\author{Radosław Szewczyk, 319180}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Zadanie 1}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.75\linewidth]{./media/image1.png}
+    \caption{Automatyczne wykonanie komendy "dotnet test" bez prośby o akceptację}
+\end{figure}
+
+\section{Zadanie 2}
+
+Niestety ale Agent miał problem z działaniem na już stworzonym projekcie i co chwila zapętlał się w swoich własnych błędach implementacyjncyh, więc postanowiłem wykonać komendę \textbf{rm -rf *} i zlecić mu polecenie zaimplementowania nowego projektu, kilku endpointów i testów od zera. Niektóre komendy wymagały akceptacji i kilkakrotnie Agent musiał poprawiać swoje błędy implementacyjne, ale koniec końców wszystkie napisane przez niego testy przeszły (wymagało to ode mnie 2 requestów łącznie z tym początkowym).
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.75\linewidth]{./media/image2.png}
+    \caption{Wykonanie bardziej rozbudowanej czynności ze zwiększoną liczbą możliwych requestów}
+\end{figure}
+
+\section{Zadanie 3}
+
+Niestety w obecnym środowisku (zaktualizowałem zarówno Copilot jak i VS Code do najnowszych wersji) nie mogłem zlokalizować opcji \textbf{Generate Instructions}, dlatego posłużyłem się alternatywą - użyłem \textbf{@workspace} oraz zleciłem Agentowi precyzyjne polecenie, co dokładnie ma zrobić.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.75\linewidth]{./media/image2.png}
+    \caption{Stworzony plik copilot-instructions.md z kompletną strukturą projektu}
+\end{figure}
+
+
+\end{document}
