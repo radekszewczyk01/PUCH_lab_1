@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjektDotNetApi", "ProjektDotNetApi\ProjektDotNetApi.csproj", "{5B541700-9F43-8B2A-EB4D-0E249E6FE87F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjektDotNetApi.Tests", "ProjektDotNetApi.Tests\ProjektDotNetApi.Tests.csproj", "{D2A67BCB-F722-FC1C-26BF-186E354BEEBB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B541700-9F43-8B2A-EB4D-0E249E6FE87F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B541700-9F43-8B2A-EB4D-0E249E6FE87F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B541700-9F43-8B2A-EB4D-0E249E6FE87F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B541700-9F43-8B2A-EB4D-0E249E6FE87F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2A67BCB-F722-FC1C-26BF-186E354BEEBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2A67BCB-F722-FC1C-26BF-186E354BEEBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2A67BCB-F722-FC1C-26BF-186E354BEEBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2A67BCB-F722-FC1C-26BF-186E354BEEBB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {735C6E6E-992F-4AD0-B96F-EE3862634183}
+	EndGlobalSection
+EndGlobal
