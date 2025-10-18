@@ -9,8 +9,8 @@ namespace ProjektDotNetApi.Controllers
         [HttpGet]
         public IActionResult GetTime()
         {
-            var nowUtc = System.DateTime.UtcNow;
-            var nowLocal = System.DateTime.Now;
+            var nowUtc = System.DateTimeOffset.UtcNow;
+            var nowLocal = System.DateTimeOffset.Now;
             var tz = System.TimeZoneInfo.Local.StandardName;
 
             return Ok(new {
