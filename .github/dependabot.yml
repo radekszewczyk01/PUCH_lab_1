@@ -1,0 +1,15 @@
+# To jest zawartość pliku .github/dependabot.yml
+
+version: 2
+updates:
+  # Konfiguracja dla NuGet (pakiety .NET)
+  - package-ecosystem: "nuget"
+    directory: "/"  # Sprawdzaj w głównym katalogu repozytorium
+    schedule:
+      interval: "weekly" # Sprawdzaj raz w tygodniu
+
+  # Konfiguracja dla GitHub Actions (aby aktualizować akcje)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
