@@ -1,0 +1,34 @@
+# To jest zawartość pliku .github/workflows/copilot-setup-steps.yml
+
+# Nazwa tego workflow
+name: Copilot Setup
+
+# Ten workflow nie będzie uruchamiany automatycznie, służy tylko jako kontekst dla Copilota
+on:
+  workflow_dispatch:
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      # Krok 1: Pobranie kodu repozytorium
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # Krok 2: Instalacja .NET 9
+      - name: Setup .NET 9
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      # Krok 3: Przywrócenie pakietów NuGet
+      - name: Restore dependencies
+        run: dotnet restore
+
+      # Krok 4: Instalacja workload MAUI (odkomentuj, jeśli potrzebujesz)
+      # - name: Install MAUI workload
+      #   run: dotnet workload install maui
+
+      # Krok 5: Instalacja Aspire CLI (odkomentuj, jeśli potrzebujesz)
+      # - name: Install Aspire workload
+      #   run: dotnet workload install aspire
