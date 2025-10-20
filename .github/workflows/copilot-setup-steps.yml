@@ -13,7 +13,7 @@ jobs:
     steps:
       # Krok 1: Pobranie kodu repozytorium
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # Krok 2: Instalacja .NET 9
       - name: Setup .NET 9
